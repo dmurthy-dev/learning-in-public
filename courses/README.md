@@ -1,7 +1,6 @@
-# Automation Starter — Evidence-Based Notes
+# Automation Starter -- Evidence-Based Notes
 
-This directory contains structured notes and observations from the
-**UiPath Automation Starter** course.
+This directory contains structured notes and observations from the **UiPath Automation Starter** course.
 
 Notes are written **after completing each module** and focus on:
 - Core concepts
@@ -41,6 +40,15 @@ were discovered through execution failures.
 ## Evidence Index
 - OAuth failure (Day 02): `assets/day-02/oauth-403-error.png`, `assets/day-02/raw-error.json`
 - Google Drive limitation (Day 06): `assets/day-06/gdrive-folder-download-error.txt`
+
+---
+
+## Documentation Gaps Identified
+- Lack of explicit environment assumptions
+- No warning about Google Drive folder limitations
+- OAuth consent steps insufficiently emphasized
+
+These gaps informed later documentation judgment during external contributions.
 
 ---
 

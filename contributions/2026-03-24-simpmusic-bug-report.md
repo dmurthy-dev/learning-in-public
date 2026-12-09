@@ -1,8 +1,8 @@
-# SimpMusic Android Playback Bug Report — Issue #1894
+# SimpMusic Android Playback Bug Report -- Issue #1894
 
 - **Reported Issue:** https://github.com/maxrave-dev/SimpMusic/issues/1894
 - **Root-Cause Issue:** https://github.com/maxrave-dev/SimpMusic/issues/2022
-- **Date Reported:** March 24, 2026 · **Closed as Fixed:** June 6, 2026
+- **Date Reported:** March 24, 2026 | **Closed as Fixed:** June 6, 2026
 
 ## What I Did (`@dmurthy-dev`, `#1894`)
 - Reproduced background track-transition autoplay failure manually on Poco X6 Pro (HyperOS 2.0.207.0 / Android 15, SimpMusic v1.1.1).
