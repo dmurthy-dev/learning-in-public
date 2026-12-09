@@ -1,7 +1,7 @@
 # Daily Logs
 
-Starting January 7, 2025
+Starting January 6, 2026
 
 ## Structure
 - One file per day: `YYYY-MM-DD-day-XX.md`
-- Weekly summaries every Sunday
+- Weekly summaries in `weekly-reviews/`
